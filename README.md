@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Многоячеечная PWA-симуляция Lenia: отдельные экосистемы, климат и масштабирование. Смежные проекты: [Lenia](https://github.com/Genocide12/lenia), [Аквариум](https://github.com/Genocide12/lenia-aquarium).
+
+**EN.** Multi-cell Lenia PWA with separate ecosystems, climate and zoom. Related: [Lenia](https://github.com/Genocide12/lenia), [Aquarium](https://github.com/Genocide12/lenia-aquarium).
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/lenia-pond) · [Открыть / Open](https://genocide12.github.io/lenia-pond/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # Пруд Лении
 
 Пруд из тысяч квадратов-блюдцев, в каждом — своя жизнь и свой климат.
