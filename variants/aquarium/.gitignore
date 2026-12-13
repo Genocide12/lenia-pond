@@ -1,0 +1,12 @@
+skills/
+node_modules/
+.next/
+.next-export/
+out/
+dev.log
+tool-results/
+scripts/orig/
+scripts/*.png
+scripts/shot*.png
+db/
+.env*

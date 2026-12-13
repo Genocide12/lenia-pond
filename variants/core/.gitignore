@@ -1,0 +1,30 @@
+# deps / build
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# runtime junk
+dev.log
+server.log
+*.log
+.DS_Store
+
+# sandbox-only stuff
+db/
+db.custom.db
+.zscripts/
+skills/
+upload/
+download/
+examples/
+mini-services/
+tests/
+agent-ctx/
+.env
+.env.*
+
+# sandbox gateway config
+Caddyfile
+.next-export/
